@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 
 $dest = "$env:LOCALAPPDATA\CLIApp"
-$exeUrl = "https://intranet/cliapp/cliapp.exe"
+$exeUrl = "https://github.com/FelixStaff/CLIApp/releases/download/dev/main.exe"
 $exePath = Join-Path $dest "cliapp.exe"
 
 Write-Host "Instalando CLIApp..."
